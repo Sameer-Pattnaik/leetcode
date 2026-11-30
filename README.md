@@ -1573,11 +1573,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Sameer-Pattnaik/leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/Sameer-Pattnaik/leetcode/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
 | [3650-minimum-cost-path-with-edge-reversals](https://github.com/Sameer-Pattnaik/leetcode/tree/master/3650-minimum-cost-path-with-edge-reversals) |
 ## Union-Find
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Sameer-Pattnaik/leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [3600-maximize-spanning-tree-stability-with-upgrades](https://github.com/Sameer-Pattnaik/leetcode/tree/master/3600-maximize-spanning-tree-stability-with-upgrades) |
 ## Minimum Spanning Tree
 |  |
